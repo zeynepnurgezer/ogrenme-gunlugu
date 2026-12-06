@@ -6,3 +6,4 @@ Bu günlükte bilgisayar mühendisliğinde öğrendiğiklerimin notunu tutuyorum
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 06.12.2026 | Diziler | [listeler/liste.md](listeler/liste.md) |
